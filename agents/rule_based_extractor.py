@@ -37,3 +37,14 @@ def extract_phone(text: str) -> Optional[str]:
 
     match = re.search(r"\b[6-9]\d{9}\b", text)
     return match.group(0) if match else None
+
+def extract_email_phone(text: str) -> dict:
+    """
+    Extracts email and phone using deterministic regex-based logic.
+    """
+
+    return {
+        "email": extract_email(text),
+        "phone": extract_phone(text)
+    }
+
