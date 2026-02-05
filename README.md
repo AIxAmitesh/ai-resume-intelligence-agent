@@ -68,19 +68,18 @@ ai-resume-intelligence-agent/
 ## ▶️ How to Run
 1. Clone the repository
 2. Create and activate a virtual environment
-3. Install dependencies
-```bash
-pip install -r requirements.txt
+3. Install dependencies:
+   ```bash
+   pip install -r requirements.txt
 
 
 ---
-## ▶️ Run the pipeline
+## ▶️ Run the Pipeline
 python main.py
 
 
 ---
 ## 📄 Sample Output
-
 ```json
 {
   "name": "Amitesh Singh",
@@ -90,9 +89,11 @@ python main.py
   "experience_summary": "Aspiring AI engineer with experience in Python and NLP projects.",
   "location": "India"
 }
+```
 
 
 ---
 ## 👤 Author
 Amitesh Singh
+
 
